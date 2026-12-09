@@ -11,9 +11,6 @@ epsilon = 0.08  # timescale separation
 D = 0.1 # diffusive coupling strength
 N = 100   # number of neurons
 
-G = nx.watts_strogatz_graph(N, 2, 0.)  # Create a Watts-Strogatz small-world network
-A = nx.to_numpy_array(G)  # Adjacency matrix of the network
-
 # FHN dynamics with diffusive coupling
 def fhn_ring(y, t, N, D, a, b, tau, I_ext):
     u = y[:N]
